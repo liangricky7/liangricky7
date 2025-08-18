@@ -15,8 +15,8 @@ I'm experienced working with **Full Stack Development** in C# and MERN stacks in
 <h3>What I'm Working On </h3>
 <hr>
 <pre>
+🖥️ FormulaSAE @ LSU Website and Member Portal
 🚗 FormulaSAE @ LSU Custom Dash Device
-🚶 Stride, an automatic Schedule Generator
 🐯 LSU EE Department Website
 </pre>
 <!--
